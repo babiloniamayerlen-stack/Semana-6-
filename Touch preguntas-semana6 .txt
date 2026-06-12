@@ -1,0 +1,56 @@
+touch preguntas-semana6.txt
+
+Pregunta 1
+¿Qué es JSON?
+
+A. Un sistema operativo
+
+✅. Un formato de intercambio de datos usado entre aplicaciones
+
+C. Un editor de código
+
+D. Un navegador
+
+Pregunta 2
+¿Qué permite express.json() en una aplicación Express?
+
+A. Ejecutar JavaScript
+
+✅. Leer datos enviados en formato JSON en una petición
+
+C. Crear bases de datos
+
+D. Crear páginas web
+
+Pregunta 3
+¿Dónde se encuentran los datos enviados en una petición POST cuando usamos Express?
+
+A. req.file
+
+✅. req.body
+
+C. req.system
+
+D. req.data
+
+Pregunta 4
+¿Cuál de las siguientes opciones representa correctamente un objeto JSON?
+
+A. nombre = "Juan"
+
+B. { nombre: Juan }
+
+✅. { "nombre": "Juan" }
+
+D. nombre:Juan
+
+touch reflexion-semana6.txt
+
+¿Por qué es importante que las plataformas tecnológicas puedan recibir reportes o información enviada por los ciudadanos de forma estructurada?
+
+es importante por que facilita la clasificación y análisis y ordena rápidamente sin necesidad de interpretar textos libres o formatos desigules
+y también reduce errores se envía la información exacta que se necesita , también acelera las respuestas
+los sistemas pueden procesarla automáticamente yejpra 
+la trazabilidad ya que cada reporte tiene datos uniformes lo que permite seguir su evolución , verificar acciones y  generar historiales confiables 
+pues  estructura la información convierte los reportes en datos útiles , procesables tanto para atender cada caso como para mejorar servicios
+públicos o privados.
